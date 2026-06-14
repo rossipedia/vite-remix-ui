@@ -5,12 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "tsgo && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
-    "remix": "^3.0.0-beta.2",
-    "typescript": "~6.0.2",
-    "vite": "^8.0.12"
+    "@typescript/native-preview": "beta",
+    "remix": "^3.0.0-beta.4",
+    "vite": "^8.0.16"
   }
 }
